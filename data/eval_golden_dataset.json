@@ -1,0 +1,29 @@
+[
+  {
+    "question_id": "QA-001",
+    "query_type": "exact_keyword",
+    "question": "모델코드 16ZD90SP-KR0193 노트북의 정확한 무게, GPU, RAM 용량과 가격을 알려줘",
+    "ground_truth": "모델코드 16ZD90SP-KR0193 제품은 LG전자 그램 프로 16이다. 무게는 1.19kg이다. GPU는 RTX4070 8GB이다. RAM은 64GB이다. 가격은 1,500,000원이다.",
+    "category": "노트북",
+    "max_budget": 1800000,
+    "activity_keywords": ["16ZD90SP-KR0193", "그램 프로 16 64GB"]
+  },
+  {
+    "question_id": "QA-002",
+    "query_type": "single_hop",
+    "question": "50만원 이하 예산으로 맥북 연결 및 KVM 스위치, 피벗 스탠드가 지원되는 LG 27인치 4K 모니터 추천해줘",
+    "ground_truth": "추천 모델은 LG전자 울트라파인 4K UHD 27UQ850V-KR0002이다. 가격은 460,000원으로 50만원 이하이다. 27인치 4K IPS Black 패널을 사용한다. KVM 스위치를 내장하고 있다. 피벗/엘리베이션 스탠드를 지원한다. USB-C 케이블 하나로 맥북 충전과 4K 화면 출력을 동시에 할 수 있다.",
+    "category": "모니터",
+    "max_budget": 500000,
+    "activity_keywords": ["27UQ850V-KR0002", "27인치 4K 피벗 모니터"]
+  },
+  {
+    "question_id": "QA-003",
+    "query_type": "multi_hop",
+    "question": "노트북에 케이블 하나만 꽂아서 듀얼 모니터와 유선랜을 연결할 18포트 확장 칼디짓 TS4 도킹스테이션 추천해줘",
+    "ground_truth": "추천 제품은 칼디짓 TS4 썬더볼트4 독이다. 18포트 확장을 지원한다. 듀얼 4K 60Hz 출력을 지원하여 모니터 두 대를 연결할 수 있다. 가격은 45만원 이하이다. 노트북에 케이블 하나만 꽂으면 듀얼 모니터와 유선랜을 함께 연결할 수 있다.",
+    "category": "도킹스테이션",
+    "max_budget": 450000,
+    "activity_keywords": ["TS4-US-AMZ", "칼디짓 TS4 18포트"]
+  }
+]

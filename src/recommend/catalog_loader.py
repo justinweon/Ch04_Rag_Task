@@ -19,7 +19,7 @@ def _fetch_existing_product_ids() -> set[str]:
     """
     existing: set[str] = set()
     try:
-        with get_raw_pg_connection() as conn:
+        with get_raw_db_connection() as conn:
             with conn.cursor() as cur:
                 cur.execute(query, (settings.RECOMMEND_COLLECTION,))
                 existing = {row[0] for row in cur.fetchall() if row[0]}
